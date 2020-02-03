@@ -4,8 +4,8 @@
 This is a tool built for Shades Of Vengeance for easy creation and analysis of role-playing skill trees.
 
 It details two applications:
- - Tree Builder
- - Tree Checker
+ - [Tree Builder](https://github.com/FreddieRa/SkillTrees/wiki/Tree-Builder)
+ - [Tree Checker](https://github.com/FreddieRa/SkillTrees/wiki/Tree-Checker)
 
 Check out the individual pages to see documentation and function. 
 

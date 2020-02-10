@@ -9,6 +9,10 @@ This is the application in which the trees are actually built. It contains funct
 
 **`8`** : This will snap every node to the nearest 20px.
 
+**`9`** : This will run the CalcAll function, as well as the MaxOfEachStat function.
+
+**`CTRL + F`** : Search for whether a node name contains a given substring (case-insensitive).
+
 ### Modes:
 1. **Add a new node**
     - If you type simply the 3-letter shortening (these can be found in the "Data" tab) then it will add an `[ID]: +1 [Statistic]` node. 
